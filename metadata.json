@@ -1,0 +1,7 @@
+{
+  "name": "Supermarket Cloud Accounting System",
+  "description": "A professional supermarket accounting and inventory management system with ImgBB cloud integration for item images, featuring a responsive Arabic interface, real-time POS, and sales analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
